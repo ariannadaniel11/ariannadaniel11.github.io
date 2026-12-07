@@ -1,7 +1,9 @@
-# ariannadaniel.com
+# https://ariannadaniel11.github.io/
+
+URL: https://ariannadaniel11.github.io/
 
 Personal site. Plain HTML and CSS, no build step, no dependencies. Edit a file,
-commit, and GitHub Pages publishes it in about a minute.
+commit, and hosted on GitHub Pages
 
 ## Files
 
@@ -14,7 +16,7 @@ notes/index.html        the blog index
 notes/post-template.html  copy this to start a new post
 ```
 
-## Turning it on
+## Turning it on (Do NOT NEED TO DO THIS AGAIN)
 
 1. Push this repo to GitHub.
 2. In the repo, go to **Settings → Pages**.
@@ -22,27 +24,6 @@ notes/post-template.html  copy this to start a new post
    branch `main`, folder `/ (root)`. Save.
 4. A minute later the site is live at `https://addaniel-16.github.io/personal_website/`
 
-## Getting your name in the URL
-
-Buy `ariannadaniel.com` (or `.org`, `.science`) from Namecheap, Cloudflare or
-Google Domains, about $12/year. Then:
-
-1. Create a file in this repo called `CNAME` containing one line:
-   `ariannadaniel.com`
-2. At your domain registrar, add these DNS records:
-
-   | Type  | Name | Value |
-   |-------|------|-------|
-   | A     | @    | 185.199.108.153 |
-   | A     | @    | 185.199.109.153 |
-   | A     | @    | 185.199.110.153 |
-   | A     | @    | 185.199.111.153 |
-   | CNAME | www  | addaniel-16.github.io |
-
-3. In **Settings → Pages**, enter the domain in *Custom domain* and tick
-   *Enforce HTTPS*.
-
-Everything on the site uses relative links, so nothing breaks when the domain changes.
 
 ## Adding a photo
 

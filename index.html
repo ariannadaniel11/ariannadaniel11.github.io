@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arianna Daniel, PhD — Computational biologist</title>
+<meta name="description" content="Arianna Daniel, PhD. Computational biologist working on antifungal drug discovery for Valley fever: subtractive genomics, structure-based virtual screening, and machine learning for compound prioritization.">
+
+<!-- Social preview. Replace images/social.jpg with a 1200x630 image when you have one. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arianna Daniel, PhD — Computational biologist">
+<meta property="og:description" content="Narrowing a fungal proteome to a handful of testable antifungal compounds.">
+<meta property="og:image" content="images/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Arianna Daniel, PhD</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#skills">Skills</a>
+      <a href="notes/index.html">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================
+     HERO
+     The funnel numbers are the real reduction from the Coccidioides
+     proteome down to validated compounds. Update them as results change.
+     ============================================================ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>I find the few compounds worth testing.</h1>
+      <p class="lede">
+        Computational biologist working on antifungal drug discovery for Valley fever.
+        I build pipelines that take an entire fungal proteome and narrow it to a
+        short list of candidates, then carry that list into the lab to see whether
+        it holds up.
+      </p>
+      <div class="whereami">
+        <span>PhD, Quantitative &amp; Systems Biology, UC&nbsp;Merced</span>
+        <span>Sacramento, California</span>
+        <span>Open to roles in computational drug discovery</span>
+      </div>
+    </div>
+
+    <div class="funnel" aria-label="Scale of the screening pipeline">
+      <p class="funnel-head">One pipeline, from whole proteome to testable compounds</p>
+
+      <div class="step">
+        <span class="step-n">1</span>
+        <div>
+          <span class="step-fig">64,255</span>
+          <div class="step-bar"></div>
+          <span class="step-label">proteins in the <em class="sp">Coccidioides</em> proteome</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-n">2</span>
+        <div>
+          <span class="step-fig">216</span>
+          <div class="step-bar"></div>
+          <span class="step-label">essential, pathogen-specific drug targets</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-n">3</span>
+        <div>
+          <span class="step-fig">2,815</span>
+          <div class="step-bar"></div>
+          <span class="step-label">compounds docked, ~1.3&nbsp;million interactions</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-n">4</span>
+        <div>
+          <span class="step-fig">11</span>
+          <div class="step-bar"></div>
+          <span class="step-label">consensus candidates, now in susceptibility testing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ ABOUT ============================================================ -->
+<section id="about">
+  <div class="wrap split">
+    <div class="rail">
+      <b>About</b>
+      <!-- TO REPLACE: save your headshot over images/portrait.jpg -->
+      <img class="rail-portrait" src="images/portrait.jpg" alt="Arianna Daniel">
+    </div>
+    <div>
+      <p class="lede" style="margin-bottom:1.5rem;">
+        I grew up in the San Joaquin Valley, where Valley fever is something people
+        know by name rather than from a textbook.
+      </p>
+      <p>
+        <em class="sp">Coccidioides</em> lives in the dry soil of the region I am from. Breathing in
+        its spores causes coccidioidomycosis, and the treatment options have barely
+        changed in decades: long courses of a small number of antifungals, with real
+        toxicity and a growing resistance problem. The World Health Organization lists
+        it as a priority fungal pathogen. Very few people work on it.
+      </p>
+      <p>
+        My dissertation was an attempt to make that problem smaller and more tractable
+        by computation. Rather than screening blindly, I used subtractive genomics to
+        find proteins the fungus cannot live without and humans do not share, predicted
+        their structures, docked thousands of compounds against them, and trained
+        classifiers to rank what came out. The point of all of it is to hand a
+        wet-lab scientist a list of eleven compounds instead of three thousand.
+      </p>
+      <p>
+        I work in both directions. I write the pipelines, and I also run the
+        susceptibility assays that tell me whether the predictions were any good.
+        That loop, where a bad experimental result sends me back to change the model,
+        is the part of the work I find most interesting.
+      </p>
+      <p class="small">
+        Outside the lab I am an athlete, which is mostly a polite way of saying I need
+        something to do with the hours when a docking job is running.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PHOTOS
+     TO ADD A PHOTO: drop the file in the images/ folder, then copy one
+     <figure class="shot"> block below and change the src and caption.
+     Delete this whole <section> if you would rather not have photos.
+     ============================================================ -->
+<section id="photos">
+  <div class="wrap split">
+    <div class="rail"><b>In practice</b></div>
+    <div>
+      <h2>The work, as it actually looks</h2>
+      <p>Conferences, the bench, the cluster, and the valley the whole project is about.</p>
+
+      <div class="strip">
+        <figure class="shot">
+          <img src="images/photo-1.jpg" alt="Arianna presenting a research poster at Drug Discovery Chemistry 2026">
+          <figcaption>Drug Discovery Chemistry 2026, San Diego.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/photo-2.jpg" alt="Setting up a broth microdilution antifungal susceptibility plate">
+          <figcaption>Setting up an 8-point dose response.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="images/photo-3.jpg" alt="Predicted protein structure with a docked compound in the binding pocket">
+          <figcaption>A pocket worth docking into.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     RESEARCH
+     TO ADD A PROJECT: copy one <article class="project"> block and edit it.
+     ============================================================ -->
+<section id="research">
+  <div class="wrap split">
+    <div class="rail">
+      <b>Research</b>
+      Three connected projects, read top to bottom as one pipeline.
+    </div>
+    <div>
+      <h2>Research</h2>
+
+      <article class="project">
+        <p class="meta">Target identification</p>
+        <h3>Finding targets the fungus needs and we do not have</h3>
+        <p>
+          A subtractive genomics pipeline that filters the full <em class="sp">Coccidioides</em>
+          proteome down to proteins that are essential to the fungus, absent from the
+          human proteome, and structurally druggable. Structures came from AlphaFold2
+          where no experimental structure existed; binding pockets from fpocket.
+        </p>
+        <div class="results">
+          <div class="result"><b>64,255 &rarr; 216</b><span>proteins to candidate targets</span></div>
+          <div class="result"><b>992</b><span>essential genes mapped</span></div>
+          <div class="result"><b>470</b><span>druggable pockets identified</span></div>
+        </div>
+        <ul class="tags">
+          <li>CD-HIT</li><li>BLASTp</li><li>DEG</li><li>AlphaFold2</li><li>fpocket</li><li>Python</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <p class="meta">Virtual screening</p>
+        <h3>Docking at scale, with a defensible cutoff</h3>
+        <p>
+          Structure-based virtual screening of a curated compound library against the
+          prioritized targets using GPU-accelerated docking. The harder half of this
+          project was not the docking but deciding what counts as a hit: I benchmarked
+          against DUD-E decoys and used Z-score normalization with a controlled
+          false-positive rate rather than an arbitrary score threshold.
+        </p>
+        <div class="results">
+          <div class="result"><b>2,815</b><span>compounds screened</span></div>
+          <div class="result"><b>~1.3M</b><span>docking interactions</span></div>
+          <div class="result"><b>342</b><span>novel scaffolds after similarity filtering</span></div>
+        </div>
+        <ul class="tags">
+          <li>AutoDock Vina-GPU</li><li>RDKit</li><li>ChEMBL</li><li>DUD-E</li><li>pandas</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <p class="meta">Machine learning</p>
+        <h3>Learning which compounds are worth the bench time</h3>
+        <p>
+          Binary classifiers trained on QSAR descriptors, MACCS keys and Morgan
+          fingerprints to rank compounds for antifungal activity. Six model families
+          were compared. Cross-validation favoured Naive Bayes, but external validation
+          did not, so the final strategy uses a Morgan-fingerprint SVM as the primary
+          model with a MACCS-SVM as independent confirmation. Agreement between the two
+          produced the shortlist.
+        </p>
+        <div class="results">
+          <div class="result"><b>94.9%</b><span>external validation accuracy</span></div>
+          <div class="result"><b>5.1%</b><span>false positive rate</span></div>
+          <div class="result"><b>11</b><span>consensus compounds prioritized</span></div>
+        </div>
+        <ul class="tags">
+          <li>scikit-learn</li><li>RDKit</li><li>Morgan / ECFP4</li><li>MACCS</li><li>QSAR</li>
+        </ul>
+        <div class="actions">
+          <a href="https://github.com/addaniel-16/QSAR-anti-Coccidioides">Code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <p class="meta">Experimental validation &middot; in progress</p>
+        <h3>Taking the shortlist to the bench</h3>
+        <p>
+          Broth microdilution susceptibility testing of the eleven prioritized
+          compounds against <em class="sp">Coccidioides</em>, with amphotericin B as reference.
+          Readouts combine visual MIC, hyphal morphology by imaging, and XTT metabolic
+          viability at 48 hours. This is the step that decides whether the
+          computational prioritization actually worked.
+        </p>
+        <ul class="tags">
+          <li>BSL-3</li><li>Broth microdilution</li><li>XTT viability</li><li>EVOS imaging</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PUBLICATIONS
+     TO ADD AN ENTRY: copy one <li> and edit it. Keep your own name in
+     <span class="me"> so it stays bold.
+     ============================================================ -->
+<section id="publications">
+  <div class="wrap split">
+    <div class="rail"><b>Publications &amp; talks</b></div>
+    <div>
+      <h2>Publications &amp; talks</h2>
+
+      <p class="grouping">Peer-reviewed</p>
+      <ol class="pubs">
+        <li>
+          <!-- TODO Arianna: paste the exact title, volume and DOI of your 2025 J. Fungi review here. -->
+          <p class="cite">
+            <span class="me">Daniel, A.</span>, &amp; Hoyer, K. K.
+            Review of computational approaches to antifungal drug discovery for
+            <em class="sp">Coccidioides</em>.
+            <span class="venue">Journal of Fungi</span>, 2025.
+          </p>
+          <p class="links"><a href="#">DOI</a></p>
+        </li>
+      </ol>
+
+      <p class="grouping">Conference abstracts</p>
+      <ol class="pubs">
+        <li>
+          <p class="cite">
+            Hoyer, K., <span class="me">Daniel, A.</span>, Tejeda-Garibay, S.,
+            Maslivetc, V., Fagbayibo, A., &amp; LaClair, J.
+            Discovery of novel antifungal candidates for coccidioidomycosis through
+            integrated drug screening and proteomics.
+            <span class="venue">The Journal of Immunology</span>, 215(Supplement 1), 2026.
+          </p>
+          <p class="links">
+            <a href="https://academic.oup.com/jimmunol/article/215/Supplement_1/vkag141.1056/8744746">Abstract</a>
+          </p>
+        </li>
+      </ol>
+
+      <p class="grouping">Selected talks &amp; posters</p>
+      <ol class="pubs">
+        <li>
+          <p class="cite">
+            Computational antifungal drug discovery for <em class="sp">Coccidioides</em>:
+            structure-based virtual screening and machine learning.
+            <span class="venue">Drug Discovery Chemistry 2026</span>, San Diego, April 2026.
+            Poster P119.
+          </p>
+        </li>
+        <li>
+          <p class="cite">
+            Dissertation seminar: <em>Reduce, reuse, recycle. Accelerating antifungal
+            drug discovery through computational target and compound prioritization.</em>
+            <span class="venue">UC Merced</span>, 2026.
+          </p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SKILLS ============================================================ -->
+<section id="skills">
+  <div class="wrap split">
+    <div class="rail"><b>Skills</b></div>
+    <div>
+      <h2>What I work with</h2>
+      <div class="skills">
+        <div>
+          <h4>Cheminformatics &amp; docking</h4>
+          <p>RDKit, AutoDock Vina-GPU, fingerprint and descriptor generation, similarity and scaffold analysis, ChEMBL and DrugBank curation.</p>
+        </div>
+        <div>
+          <h4>Machine learning</h4>
+          <p>scikit-learn, QSAR modelling, classifier benchmarking, external validation, enrichment metrics including BEDROC and ROC-AUC.</p>
+        </div>
+        <div>
+          <h4>Structural biology</h4>
+          <p>AlphaFold2 prediction and validation, binding-site detection, PyMOL and ChimeraX, structure-based target assessment.</p>
+        </div>
+        <div>
+          <h4>Genomics</h4>
+          <p>Subtractive genomics, comparative proteome filtering, functional annotation, single-cell RNA-seq with Seurat and CellRanger.</p>
+        </div>
+        <div>
+          <h4>Engineering</h4>
+          <p>Python, pandas, R, Git, HPC job orchestration on shared compute clusters, reproducible analysis notebooks.</p>
+        </div>
+        <div>
+          <h4>Wet lab</h4>
+          <p>BSL-2 and BSL-3 practice, antifungal susceptibility testing, microscopy and imaging, viability assays, cold-chain handling.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CONTACT ============================================================ -->
+<section id="contact">
+  <div class="wrap split">
+    <div class="rail"><b>Contact</b></div>
+    <div>
+      <div class="panel">
+        <h2 style="margin-top:0;">Looking for my next role</h2>
+        <p style="max-width:58ch;">
+          I am looking for computational drug discovery, cheminformatics, and
+          ML-for-therapeutics work, on the West Coast or remote. If you are building
+          something in that space, I would like to hear about it. I also answer
+          questions about Valley fever from anyone who asks.
+        </p>
+        <div class="btn-row">
+          <!-- TODO Arianna: add your CV as files/arianna-daniel-cv.pdf -->
+          <a class="btn" href="files/arianna-daniel-cv.pdf">Download CV (PDF)</a>
+          <a class="btn btn-quiet" href="mailto:ariannadaniel16@gmail.com">Email me</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; 2026 Arianna Daniel</span>
+    <div class="foot-links">
+      <a href="mailto:ariannadaniel16@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/arianna-daniel/">LinkedIn</a>
+      <a href="https://github.com/addaniel-16">GitHub</a>
+      <!-- TODO Arianna: paste your Google Scholar and ORCID links -->
+      <a href="#">Google Scholar</a>
+      <a href="#">ORCID</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

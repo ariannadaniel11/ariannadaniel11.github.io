@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What counts as a hit? — Arianna Daniel, PhD</title>
+<meta name="description" content="Why I stopped picking a round number for my docking score cutoff and used decoy benchmarking instead.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="../index.html">Arianna Daniel, PhD</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="index.html" aria-current="page">Notes</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section>
+  <div class="wrap">
+    <article class="post">
+      <p class="meta">December 2026</p>
+      <h1 style="font-size:clamp(1.9rem,4.5vw,2.8rem);">What counts as a hit?</h1>
+
+      <p class="lede">
+        Docking hands you a score for every compound you screen. Nothing in the output
+        tells you where to stop reading.
+      </p>
+
+      <p>
+        When I finished the first full docking run against my prioritized
+        <em class="sp">Coccidioides</em> targets, I had roughly 1.3 million
+        protein-ligand interactions and a column of binding affinities. The obvious
+        next move is to sort the column and take the top slice. The question is how
+        thick that slice should be, and the honest answer is that most people choose it
+        by habit. Minus eight kilocalories per mole shows up constantly in the
+        literature. So does "top one percent."
+      </p>
+
+      <p>
+        Both are arbitrary. Worse, they are arbitrary in a way that hides itself,
+        because the number looks quantitative.
+      </p>
+
+      <h2>The problem with a fixed threshold</h2>
+
+      <p>
+        Docking scores are not comparable across targets. A deep, well-enclosed pocket
+        will return better-looking affinities for almost anything you put in it than a
+        shallow, solvent-exposed one. If I apply one cutoff across every target in the
+        set, I am not selecting the most promising compounds. I am selecting the
+        compounds that happened to be docked against the most generous pockets.
+      </p>
+
+      <p>
+        Since the whole point of my pipeline was to compare across many targets, this
+        was not a detail I could wave away.
+      </p>
+
+      <h2>What I did instead</h2>
+
+      <p>
+        Two changes. First, normalize within each target rather than across the whole
+        set, so a score is expressed as how unusual it is for that particular pocket:
+      </p>
+
+      <pre><code>z = (score - mean_score_for_target) / std_score_for_target</code></pre>
+
+      <p>
+        Second, calibrate the threshold against something with a known answer. DUD-E
+        provides decoy compounds matched to actives on physicochemical properties but
+        topologically dissimilar, which means they should not bind. Running those
+        through the same pipeline gives a distribution of scores for things that are
+        known to be wrong.
+      </p>
+
+      <p>
+        From there the cutoff stops being a preference and becomes a decision about
+        tolerance. I picked the Z-score that held the false-positive rate on the decoy
+        set to a level I could defend, and used that same statistic across every
+        target.
+      </p>
+
+      <blockquote>
+        The useful reframing: I am not asking "which compounds scored well," I am
+        asking "how many wrong answers am I willing to send to the bench."
+      </blockquote>
+
+      <p>
+        That second question has a real answer, because bench time is finite and I am
+        the one who has to run the assay.
+      </p>
+
+      <h2>What I would tell someone starting this</h2>
+
+      <p>
+        Decide your cutoff before you look at which compounds it selects. I did not do
+        this the first time. Once you have seen that a compound you find interesting
+        sits just outside the threshold, you cannot unsee it, and every justification
+        you write afterwards is a little bit contaminated. Set the rule against decoys,
+        then apply it, then look.
+      </p>
+
+      <p class="small" style="margin-top:2.5rem;">
+        Questions or disagreements welcome:
+        <a href="mailto:ariannadaniel16@gmail.com">ariannadaniel16@gmail.com</a>
+      </p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>&copy; 2026 Arianna Daniel</span>
+    <div class="foot-links">
+      <a href="index.html">All notes</a>
+      <a href="mailto:ariannadaniel16@gmail.com">Email</a>
+      <a href="https://github.com/addaniel-16">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
